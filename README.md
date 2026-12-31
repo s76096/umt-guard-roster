@@ -133,15 +133,18 @@ PROTOTYPE/
 
 ## GitHub
 
-The folder is Git-ready with `.gitignore` and committed dependency jars in `WEB-INF/lib` so it can be built without Maven. Git is not installed on this workstation, so the repository has not been initialised yet. When Git is available or on GitHub Desktop:
+The folder is a Git repository with `.gitignore` and committed dependency jars in `WEB-INF/lib` so it can be built without Maven.
+
+- Remote: `https://github.com/s76096/umt-guard-roster` (private)
+- Branch: `main` (tracks `origin/main`)
+
+To push later changes:
 
 ```bat
 cd "C:\Users\TUF\OneDrive\Desktop\FYP\PROTOTYPE"
-git init -b main
 git add .
-git commit -m "Add guard roster prototype with web UI, scheduler and tests"
-git remote add origin https://github.com/<your-user>/<your-repo>.git
-git push -u origin main
+git commit -m "Describe the change"
+git push
 ```
 
 Before pushing, make sure the remote repository is **private** or intended to be public. Do not commit real staff data or passwords. The demo accounts are seed data for the prototype only.
